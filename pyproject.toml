@@ -1,0 +1,9 @@
+[project]
+name = "week-8-transformer-translation"
+version = "0.1.0"
+description = "Transformer-based English to French translation demo with PyTorch"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "torch",
+]
